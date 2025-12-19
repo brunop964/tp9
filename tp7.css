@@ -1,0 +1,41 @@
+body{background-color: coral;
+/*puse el fondo en este color porque lo vi en la pagina en la que me referecie*/
+}
+h1{color: #ffffff;
+    /*puse el h1 en color blanco */
+text-align: center;
+/*puse el h1 en el centro pare que se note que es importante ya que
+es el titulo*/
+}
+p{line-height: 1.5
+/*este valor se considera como un multiplicador del tamaño de la fuente
+ actual, sin necesidad de especificar unidades*/
+
+ /*se usa para asegurar que el interlineado sea proporcional
+al tamaño de la fuente y se adapte bien a diferentestamaños de patallas*/
+}
+
+.box1{ 
+    text-align: center;
+    /*centra el texto dentro del box*/
+    background-color: brown;
+    /*cambia el fondo dentro de box a brown*/
+    width: 50%;
+    /*especifica la altura*/
+    height: 100%;
+    /*especifica el ancho*/
+    margin: 5% ;
+    /*determina que tan alejado esta del borde*/
+    font-size: large;
+    /*define la altura y el tamaño de las letras del texto*/
+    padding: 4%;
+    /*determina el borde de a caja*/
+
+}/*enmarca too lo que este dentro del div tiene estas caracteristicas */
+
+.box2{
+    background-color: chocolate;
+    padding: auto;
+    width: 50%;
+    height: 100%;
+} /*creo una caja para las listas*/
